@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\sanga\csv-2-sql\build\CMakeFiles\8b1a840aef7bce0fed28dea35f7b5d2b\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{A7F1A2E1-B320-314E-AF67-BB77063CFF74}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

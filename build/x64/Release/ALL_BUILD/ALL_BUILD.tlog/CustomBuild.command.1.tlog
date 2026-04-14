@@ -1,0 +1,10 @@
+^C:\USERS\SANGA\CSV-2-SQL\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/sanga/csv-2-sql -BC:/Users/sanga/csv-2-sql/build --check-stamp-file C:/Users/sanga/csv-2-sql/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

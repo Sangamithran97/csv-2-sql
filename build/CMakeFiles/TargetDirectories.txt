@@ -1,0 +1,3 @@
+C:/Users/sanga/csv-2-sql/build/CMakeFiles/csv_to_sql.dir
+C:/Users/sanga/csv-2-sql/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/sanga/csv-2-sql/build/CMakeFiles/ZERO_CHECK.dir
